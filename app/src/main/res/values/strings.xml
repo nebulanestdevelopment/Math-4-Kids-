@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MateKids 4°</string>
+    <string name="tagline">¡Aprender es divertido!</string>
+    <string name="cd_robot_avatar">Robot compañero MateBot</string>
+    <string name="cd_back_button">Volver atrás</string>
+    <string name="cd_stars_icon">Estrellas ganadas</string>
+    <string name="cd_parent_section">Sección para padres</string>
+</resources>

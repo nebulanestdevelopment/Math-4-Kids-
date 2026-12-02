@@ -1,0 +1,6 @@
+{
+  "name": "MateKids 4°",
+  "description": "Entrenador matemático local para estudiantes de cuarto grado: tablas, multiplicaciones, divisiones, dinero en córdobas y medidas con aprendizaje adaptativo sin conexión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
